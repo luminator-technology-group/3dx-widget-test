@@ -2,41 +2,63 @@
 <html>
 <head>
     <meta charset="UTF-8">
+
     <title>3DX Widget Test</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            padding: 20px;
-            color: #333;
-        }
+    <meta name="description"
+          content="Luminator 3DEXPERIENCE Widget Test" />
 
-        button {
-            padding: 8px 16px;
-            cursor: pointer;
-        }
+    <meta name="author"
+          content="Luminator" />
 
-        #result {
-            margin-top: 15px;
-            color: #1671a3;
-            font-weight: bold;
-        }
-    </style>
+    <script type="text/javascript">
+        require([
+            "UWA/Core"
+        ], function (UWA) {
+
+            "use strict";
+
+            var myWidget = {
+
+                onLoad: function () {
+
+                    widget.body.innerHTML =
+                        '<div style="padding:20px;">' +
+                        '<h2>3DX Widget Test</h2>' +
+                        '<p>UWA widget loaded successfully.</p>' +
+                        '<button id="testButton">' +
+                        'Test Widget' +
+                        '</button>' +
+                        '<p id="result"></p>' +
+                        '</div>';
+
+                    var button =
+                        widget.body.querySelector("#testButton");
+
+                    button.addEventListener(
+                        "click",
+                        function () {
+
+                            widget.body
+                                .querySelector("#result")
+                                .textContent =
+                                "Success - UWA JavaScript is working!";
+                        }
+                    );
+                }
+            };
+
+            widget.addEvent(
+                "onLoad",
+                myWidget.onLoad
+            );
+        });
+    </script>
+
 </head>
 
 <body>
-
-    <h2>3DX Widget Test</h2>
-
-    <p>GitHub Pages test for a 3DEXPERIENCE custom widget.</p>
-
-    <button onclick="testWidget()">
-        Test Widget
-    </button>
-
-    <div id="result"></div>
-
-    <script src="main.js"></script>
-
+    Loading 3DEXPERIENCE widget...
 </body>
+
 </html>
