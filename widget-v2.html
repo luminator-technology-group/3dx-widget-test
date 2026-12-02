@@ -1,1 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:widget="http://www.netvibes.com/ns/">
+
+<head>
+
+    <title>3DX Widget Test</title>
+
+    <meta name="author" content="Luminator" />
+    <meta name="description"
+          content="3DEXPERIENCE Custom Widget Test" />
+
+    <script type="text/javascript">
+//<![CDATA[
+
+widget.addEvent("onLoad", function () {
+
+    widget.body.innerHTML = "";
+
+    var container = document.createElement("div");
+    container.style.padding = "20px";
+
+    var title = document.createElement("h2");
+    title.appendChild(
+        document.createTextNode("3DX Widget Test")
+    );
+
+    var message = document.createElement("p");
+    message.appendChild(
+        document.createTextNode("UWA widget loaded successfully.")
+    );
+
+    //]]>
+    </script>
+
+</head>
+
+<body>
+    <p>Loading...</p>
+</body>
+</html>
