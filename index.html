@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>3DX Widget Test</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            color: #333;
+        }
+
+        button {
+            padding: 8px 16px;
+            cursor: pointer;
+        }
+
+        #result {
+            margin-top: 15px;
+            color: #1671a3;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>3DX Widget Test</h2>
+
+    <p>GitHub Pages test for a 3DEXPERIENCE custom widget.</p>
+
+    <button onclick="testWidget()">Test Widget</button>
+
+    <div id="result"></div>
+
+    <script>
+        function testWidget() {
+            document.getElementById("result").textContent =
+                "Success - JavaScript is working!";
+        }
+    </script>
+
+</body>
+</html>
