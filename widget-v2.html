@@ -1,44 +1,44 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 
 <html xmlns="http://www.w3.org/1999/xhtml"
       xmlns:widget="http://www.netvibes.com/ns/">
 
 <head>
 
-    <title>3DX Widget Test</title>
+<title>3DX Widget Test V2</title>
 
-    <meta name="author" content="Luminator" />
-    <meta name="description"
-          content="3DEXPERIENCE Custom Widget Test" />
+<meta name="description" content="3DX Widget Test V2" />
 
-    <script type="text/javascript">
-//<![CDATA[
+<script type="text/javascript">
 
 widget.addEvent("onLoad", function () {
 
-    widget.body.innerHTML = "";
+    widget.body.innerHTML =
+        '<h2>3DX Widget Test V2</h2>' +
+        '<p>Widget JavaScript loaded.</p>' +
+        '<button id="btnTest">Test Widget</button>' +
+        '<p id="result">Waiting...</p>';
 
-    var container = document.createElement("div");
-    container.style.padding = "20px";
+    var button = widget.body.getElementById("btnTest");
 
-    var title = document.createElement("h2");
-    title.appendChild(
-        document.createTextNode("3DX Widget Test")
-    );
+    button.addEventListener("click", function () {
 
-    var message = document.createElement("p");
-    message.appendChild(
-        document.createTextNode("UWA widget loaded successfully.")
-    );
+        var result = widget.body.getElementById("result");
 
-    //]]>
-    </script>
+        result.innerHTML = "SUCCESS - button works.";
+
+    });
+
+});
+
+</script>
 
 </head>
 
 <body>
-    <p>Loading...</p>
+Loading...
 </body>
+
 </html>
