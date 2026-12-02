@@ -2,24 +2,29 @@
 <html>
 <head>
     <meta charset="UTF-8">
-
-    <title>3DX Report Test</title>
-
-    <link
-        rel="stylesheet"
-        type="text/css"
-        href="styles.css"
-    >
-
-    <script
-        type="text/javascript"
-        src="main.js"
-    ></script>
+    <title>Luminator 3DX Test</title>
 </head>
 
 <body>
-    <div id="app">
-        Loading widget...
-    </div>
+    <h2>Luminator 3DX Widget</h2>
+
+    <p>If you can see this, the custom widget is loading.</p>
+
+    <button id="testButton">
+        Test Widget
+    </button>
+
+    <p id="result"></p>
+
+    <script>
+        document
+            .getElementById("testButton")
+            .addEventListener("click", function () {
+
+                document.getElementById("result")
+                    .textContent =
+                    "Widget JavaScript is working.";
+            });
+    </script>
 </body>
 </html>
