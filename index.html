@@ -1,64 +1,60 @@
-<!DOCTYPE html>
-<html>
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:widget="http://www.netvibes.com/ns/">
+
 <head>
-    <meta charset="UTF-8">
 
     <title>3DX Widget Test</title>
 
+    <meta name="author" content="Luminator" />
     <meta name="description"
-          content="Luminator 3DEXPERIENCE Widget Test" />
-
-    <meta name="author"
-          content="Luminator" />
+          content="3DEXPERIENCE Custom Widget Test" />
 
     <script type="text/javascript">
-        require([
-            "UWA/Core"
-        ], function (UWA) {
+    //<![CDATA[
 
-            "use strict";
+        function initializeWidget() {
 
-            var myWidget = {
-
-                onLoad: function () {
-
-                    widget.body.innerHTML =
-                        '<div style="padding:20px;">' +
-                        '<h2>3DX Widget Test</h2>' +
-                        '<p>UWA widget loaded successfully.</p>' +
-                        '<button id="testButton">' +
+            widget.body.innerHTML =
+                '<div style="padding:20px;font-family:Arial;">' +
+                    '<h2>3DX Widget Test</h2>' +
+                    '<p>UWA widget loaded successfully.</p>' +
+                    '<button id="testButton" type="button">' +
                         'Test Widget' +
-                        '</button>' +
-                        '<p id="result"></p>' +
-                        '</div>';
+                    '</button>' +
+                    '<p id="result"></p>' +
+                '</div>';
 
-                    var button =
-                        widget.body.querySelector("#testButton");
+            var button =
+                widget.body.querySelector("#testButton");
 
-                    button.addEventListener(
-                        "click",
-                        function () {
+            button.addEventListener(
+                "click",
+                function () {
 
-                            widget.body
-                                .querySelector("#result")
-                                .textContent =
-                                "Success - UWA JavaScript is working!";
-                        }
-                    );
+                    widget.body
+                        .querySelector("#result")
+                        .textContent =
+                        "SUCCESS - Widget JavaScript is working!";
                 }
-            };
-
-            widget.addEvent(
-                "onLoad",
-                myWidget.onLoad
             );
-        });
+        }
+
+        widget.addEvent(
+            "onLoad",
+            initializeWidget
+        );
+
+    //]]>
     </script>
 
 </head>
 
 <body>
-    Loading 3DEXPERIENCE widget...
+    <p>Loading...</p>
 </body>
 
 </html>
