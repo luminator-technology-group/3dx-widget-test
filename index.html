@@ -14,24 +14,39 @@
           content="3DEXPERIENCE Custom Widget Test" />
 
     <script type="text/javascript">
-//<![CDATA[
+    //<![CDATA[
 
-widget.addEvent("onLoad", function () {
+        function initializeWidget() {
 
-    widget.body.innerHTML = "";
+            widget.body.innerHTML =
+                '<div style="padding:20px;font-family:Arial;">' +
+                    '<h2>3DX Widget Test</h2>' +
+                    '<p>UWA widget loaded successfully.</p>' +
+                    '<button id="testButton" type="button">' +
+                        'Test Widget' +
+                    '</button>' +
+                    '<p id="result"></p>' +
+                '</div>';
 
-    var container = document.createElement("div");
-    container.style.padding = "20px";
+            var button =
+                widget.body.querySelector("#testButton");
 
-    var title = document.createElement("h2");
-    title.appendChild(
-        document.createTextNode("3DX Widget Test")
-    );
+            button.addEventListener(
+                "click",
+                function () {
 
-    var message = document.createElement("p");
-    message.appendChild(
-        document.createTextNode("UWA widget loaded successfully.")
-    );
+                    widget.body
+                        .querySelector("#result")
+                        .textContent =
+                        "SUCCESS - Widget JavaScript is working!";
+                }
+            );
+        }
+
+        widget.addEvent(
+            "onLoad",
+            initializeWidget
+        );
 
     //]]>
     </script>
